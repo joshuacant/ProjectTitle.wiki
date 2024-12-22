@@ -17,8 +17,8 @@ These steps are written for Kobo device owners, who have KOReader installed to `
 # Gestures
 Two new gestures are available under "File browser" marked with the plugin name. The functions will increase or decrease by 1, the items per page in the list modes. In cover grid mode, the changes only happen when you are using the same number for columns and rows. ie: 3x3 will change to 2x2 or 4x4, but an uneven 4x2 will never change in either direction. 
 
-* Increase Items Per Page: This fits more items on the screen which results in smaller covers. Suggestion: Map under `Spread`
-* Decrease Items Per Page: This fits fewer items on the screen which results in larger covers. Suggestion: Map under `Pinch`
+* Increase Items Per Page: This fits more items on the screen which results in smaller covers. Suggestion: Map under `Pinch`
+* Decrease Items Per Page: This fits fewer items on the screen which results in larger covers. Suggestion: Map under `Spread`
 
 # Display settings and autoscan feature
 New settings are available by going to the top menu in KOReader, tapping the filing cabinet, "Settings", and then the sub-menu for this plugin. 
