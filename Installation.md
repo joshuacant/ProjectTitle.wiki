@@ -1,14 +1,18 @@
-# Install The Plugin
+# Install the plugin
 These steps are written for Kobo device owners, who have KOReader installed to `.adds/koreader`, but should work on any device if you replace that location in the steps below with your KOReader installation folder.
 
 * Before plugging your device in: Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and disable (uncheck) "Cover browser". Tap "Restart Now."
 * Plug in your device.
 * Download latest zip from the releases page.
 * Open the zip file and copy the folder `projecttitle.koplugin` to the `.adds/koreader/plugins` folder on your device.
-* Inside the `projecttitle.koplugin` folder, locate and copy the `fonts` folder to `.adds/koreader` (adding the new fonts to the existing fonts folder)
+
+# Place the additionally required fonts and icons
+* Inside the `.adds/koreader/plugins/projecttitle.koplugin` folder, locate and copy the `fonts` folder to `.adds/koreader` (adding the new fonts to the existing fonts folder)
 * Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `.adds/koreader` (adding the new icons to the existing icons folder)
 * Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now."
 * You should see the new interface. You may wish to configure the new gestures now, or enable the autoscan setting. You may also wish to tap the icon in the upper-right of the new header, and tap "Extract and cache book information" as the cache from Cover Browser is separate from this plugin.
+
+[[images/koreader-folder_locations.png]]
 
 # Gestures
 Two new gestures are available under "File browser" marked with the plugin name. The functions will increase or decrease by 1, the items per page in the list modes. In cover grid mode, the changes only happen when you are using the same number for columns and rows. ie: 3x3 will change to 2x2 or 4x4, but an uneven 4x2 will never change in either direction. 
@@ -16,7 +20,7 @@ Two new gestures are available under "File browser" marked with the plugin name.
 * Increase Items Per Page: This fits more items on the screen which results in smaller covers. Suggestion: Map under `Spread`
 * Decrease Items Per Page: This fits fewer items on the screen which results in larger covers. Suggestion: Map under `Pinch`
 
-# Display Settings and Autoscan
+# Display settings and autoscan feature
 New settings are available by going to the top menu in KOReader, tapping the filing cabinet, "Settings", and then the sub-menu for this plugin. 
 
 * The top items adjusting items per page should be self-explanatory. The options below adjust the text that appears alongside Author and Title when in the list views.
