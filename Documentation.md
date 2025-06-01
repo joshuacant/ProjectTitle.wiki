@@ -15,4 +15,4 @@
 * **Up Arrow - Tap:** Go up a folder, equivalent to "../" in the normal UI.
 * **Up Arrow - Long Press:** N/A.
 * **Menu with Chevron - Tap:** Show KOReader file manager menu.
-* **Menu with Chevron - Long Press:** N/A.
+* **Menu with Chevron - Long Press:** Start USB Storage mode.
