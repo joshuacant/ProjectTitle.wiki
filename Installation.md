@@ -1,6 +1,8 @@
 # Install the plugin
 These steps are written for Kobo device owners, who have KOReader installed to `.adds/koreader`, but should work on any device if you replace that location in the steps below with your KOReader installation folder.
 
+* Download Project Title from the [releases page](https://github.com/joshuacant/ProjectTitle/releases).
+* Project Title releases are for specific versions of KOReader. Make sure you are running the exact version listed for the release you downloaded.
 * Before plugging your device in: Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and disable (uncheck) "Cover browser". Tap "Restart Now."
 * Plug in your device.
 * Download latest zip from the releases page.
