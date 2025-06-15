@@ -8,11 +8,17 @@
 * **Heart - Long Press:** Display "Folder Shortcuts".
 * **Clock - Tap:** Display "History".
 * **Clock - Long Press:** N/A.
-* **Origami Bird (Logo, subject to change) - Tap:** Show KOReader top UI drawer.
-* **Origami Bird (Logo, subject to change) - Long Press:** Show "About" screen with details on KOReader and this plugin.
+* **Origami Bird - Tap:** Show KOReader top UI drawer.
+* **Origami Bird - Long Press:** Switch between file browser mode and library mode.
 * **Book with Back Arrow - Tap:** Open last document.
 * **Book with Back Arrow - Long Press:** N/A.
 * **Up Arrow - Tap:** Go up a folder, equivalent to "../" in the normal UI.
 * **Up Arrow - Long Press:** N/A.
 * **Menu with Chevron - Tap:** Show KOReader file manager menu.
 * **Menu with Chevron - Long Press:** N/A.
+
+# Library Mode (Experimental, subject to change, no configurable settings at present.)
+Long-press the origami bird to switch between file browser and library modes. Library mode shows all books on your device in a single flat view, no folders or sub-folders. Library mode has no configurable settings and sorts by author, then series, then title.
+
+Note 1: You must have set a "Home" folder in the KOReader settings.
+Note 2: Only scanned books will appear. If you don't have "scan home folder automatically" enabled, you should manually scan your home folder and all subfolders using the "extract and cache book information" button available via the top-right menu button.
