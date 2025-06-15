@@ -18,7 +18,7 @@
 * **Menu with Chevron - Long Press:** N/A.
 
 # Library Mode (Experimental, subject to change, no configurable settings at present.)
-Long-press the origami bird to switch between file browser and library modes. Library mode shows all books on your device in a single flat view, no folders or sub-folders. Library mode has no configurable settings and sorts by author, then series, then title.
+Long-press the origami bird to switch between file browser and library modes. Library mode shows all books on your device in a single flat view, no folders or sub-folders. For now, Library mode ignores your file browser sort settings and only sorts by "author, then series, then title".
 
 Note 1: You must have set a "Home" folder in the KOReader settings.
 Note 2: Only scanned books will appear. If you don't have "scan home folder automatically" enabled, you should manually scan your home folder and all subfolders using the "extract and cache book information" button available via the top-right menu button.
