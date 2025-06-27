@@ -10,10 +10,10 @@ _"But I don't care, I want to."_
 
 If you know what you're doing and accept the possible consequences: After copying the plugin folder to your device, open `main.lua` in a text editor and find the following code near the top:
 
-`local version_unsafe = true
-if (cv_int == safe_version) then
-    version_unsafe = false
-else`
+`local version_unsafe = true`
+`if (cv_int == safe_version) then`
+`    version_unsafe = false`
+`else`
 
 Change that first line to:
 
