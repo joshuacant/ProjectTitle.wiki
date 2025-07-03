@@ -21,13 +21,19 @@
 * **Menu with Chevron - Tap:** Show KOReader file manager menu.
 * **Menu with Chevron - Long Press:** N/A.
 
-# Library Mode (Experimental, subject to change, no configurable settings at present.)
+# Library Mode
+Experimental, subject to change!
+
 Long-press the origami bird to switch between file browser and library modes. Library mode shows all books on your device in a single flat view, no folders or sub-folders. For now, Library mode ignores your file browser sort settings and only sorts by "author, then series, then title".
+
+There is a single option to move all books you're currently reading (in progress) to the front of the list.
 
 Note 1: You must have set a "Home" folder in the KOReader settings.
 Note 2: Only scanned books will appear. If you don't have "scan home folder automatically" enabled, you should manually scan your home folder and all subfolders using the "extract and cache book information" button available via the top-right menu button.
 
-# Folder Covers (Thank you @ebanDev for your work on the user patch version)
+# Folder Covers
 Supported image formats are: .jpg, .jpeg, .png, .webp, and .gif
 Supported file names are "cover", "folder", and ".cover" and ".folder" which will be hidden from the list and grid views.
 Our recommendation is to use ".folder.jpg" or ".folder.png" but it's entirely up to you!
+
+Thank you @ebanDev for your work on the user patch version!
