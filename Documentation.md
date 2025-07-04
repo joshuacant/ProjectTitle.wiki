@@ -36,4 +36,6 @@ Supported image formats are: .jpg, .jpeg, .png, .webp, and .gif
 Supported file names are "cover", "folder", and ".cover" and ".folder" which will be hidden from the list and grid views.
 Our recommendation is to use ".folder.jpg" or ".folder.png" but it's entirely up to you!
 
+A warning on image sizes: Don't make these covers too large or they may not display on your device. Unless you have a very high resolution Android reader, there's no reason the thumbnails should be larger than 600 pixels horizontally, or over half a megabyte in size. If you place a cover image and instead see an error icon, check the file's size and resolution.
+
 Thank you @ebanDev for your work on the user patch version!
