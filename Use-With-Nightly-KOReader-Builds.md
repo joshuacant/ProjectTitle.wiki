@@ -32,7 +32,7 @@ and don't change anything else. Now Project: Title will load no matter what vers
 ***
 # New method for upcoming release (please ignore for now!)
 
-On your device, inside the KOReader folder (the same folder you found the `fonts` and `icons` folders) there is another folder named `settings`. Inside that folder create a file with this exact name (all lowercase) `pt-skipversioncheck.txt` The contents of the file do not matter and you can leave it completely empty.
+On your device, inside the KOReader folder (the same folder where you found the `plugins`, `fonts`, and `icons` folders) there is another folder named `settings`. Inside that folder create a file with this exact name (all lowercase) `pt-skipversioncheck.txt` The contents of the file do not matter and you can leave it completely empty.
 
 As long as that file is on your device, Project: Title will try loading into any version of KOReader.
 Removing the file will restore the version check and the the plugin will only load into the single approved version for that release.
