@@ -30,7 +30,7 @@ and don't change anything else. Now Project: Title will load no matter what vers
 ***
 ***
 ***
-# New method for upcoming release (please ignore for now!)
+# New Method (please ignore for now!)
 
 On your device, inside the KOReader folder (the same folder where you found the `plugins`, `fonts`, and `icons` folders) there is another folder named `settings`. Inside that `settings` folder create a file with this exact name (all lowercase):
 
