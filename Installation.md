@@ -36,5 +36,9 @@ If after ejecting, you do not see the new UI:
 * Please make sure you disabled "Cover browser" in the first step. This plugin will disable itself automatically if Cover Browser is ever enabled. 
 * Check to make sure the fonts and icons are in the right location. This plugin will disable itself automatically if these necessary files aren't found in the expected location.
 
+If Project: Title doesn't even show up in the list of plugins:
+* On your device look in the KOReader folder for a file named `crash.log` and open it in any text editor. Near the bottom, look for `therefore refusing to load Project: Title` and look at the lines above for the reason why.
+* If the reason is `Version not safe` then make sure you're using the matching KOReader version for the release you downloaded. If you are running KOReader nightly versions view this page for additional steps: [[Use With Nightly KOReader Builds]]
+
 # Uninstall
 To remove the plugin, disable it in KOReader (with reboot), then delete the `projecttitle.koplugin` folder from your device. You may also delete the `PT_bookinfo_cache.sqlite` file from the KOreader settings folder and the additional fonts and icons. Thanks for giving it a try.
