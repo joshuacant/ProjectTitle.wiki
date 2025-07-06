@@ -1,3 +1,6 @@
+# Before You Begin
+We (the authors of Project: Title) _really_ like this feature. Making book-sized progress bars was the first code we wrote. We hope you'll give it a try, but we also understand that not everyone cares. There is a setting to show progress bars for all books, all the time, without doing any of the below.
+
 # Install Plugin
 These steps require the following: You have Calibre installed and a library already set up for your books. Please seek another guide to the basics of using Calibre if you need assistance.
 
