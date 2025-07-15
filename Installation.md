@@ -12,7 +12,11 @@ These steps are written for Kobo device owners, who have KOReader installed to `
 * Inside the `.adds/koreader/plugins/projecttitle.koplugin` folder, locate and copy the `fonts` folder to `.adds/koreader` (adding the new fonts to the existing fonts folder)
 * Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `.adds/koreader` (adding the new icons to the existing icons folder)
 * Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now."
-* You should see the new interface. You may wish to configure the new gestures now, or enable the autoscan setting. You may also wish to tap the icon in the upper-right of the new header, and tap "Extract and cache book information" as the cache from Cover Browser is separate from this plugin.
+* You should see the new interface.
+* Project: Title uses a separate cache from Cover Browser, so all your books will have to be scanned again.
+  * Project: Title can seem really slow compared to Cover Browser at first because of this scanning. It will be _much_ faster once your books are scanned. Cover Browser works the same way, but if you have been using it for a while, it may have been a long time since those initial scans.
+  * To make this better, I strongly recommend you tap the "menu" icon in the upper-right of the screen, and tap "Extract and cache book information" when in your home screen. This will scan in all of your books at once, while you go do something else. Leave your reader plugged in and charging!
+* Take a look at the optional features below, some of them are pretty cool.
 
 [[images/koreader-folder_locations.png]]
 
@@ -25,8 +29,9 @@ Two new gestures are available under "File browser" marked with the plugin name.
 # Optional: Display settings and autoscan feature
 New settings are available by going to the top menu in KOReader, tapping the filing cabinet, "Settings", and then the sub-menu for this plugin. 
 
-* The top items adjusting items per page should be self-explanatory. The options below adjust the text that appears alongside Author and Title when in the list views.
-* Under "Book covers and info cache" you will find actions that will prune or empty the cache, as well as the current size of the cache. The "scan home folder for new books automatically" option will (if any only if you have manually picked a home folder in KOreader) automatically scan for new books added to your device whenever KOReader restarts or is disconnected from a USB sharing session. You can stop the autoscan at any point by tapping the screen, so you're never stuck waiting for it to finish. 
+* The top items adjusting items per page should be self-explanatory. The options below adjust various features related to the display of folders, books, the footer, etc. Experiment to find your favorites.
+* Under "Book covers and info cache" you will find actions that will prune or empty the cache, as well as the current size of the cache.
+* The "scan home folder for new books automatically" option will (if any only if you have manually picked a home folder in KOreader) automatically scan for new books added to your device whenever KOReader restarts or is disconnected from a USB sharing session. You can stop the autoscan at any point by tapping the screen, so you're never stuck waiting for it to finish. 
 
 # Optional: Change the main UI font to match
 Inside the "resources" subfolder, there is a file named "2-font-override.lua". If you want to have the main UI font match the sans-serif font used in by plugin: Create a "patches" folder inside your "koreader" folder, copy or move that .lua file into it, and restart KOReader.
