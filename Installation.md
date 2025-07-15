@@ -13,7 +13,7 @@ These steps are written for Kobo device owners, who have KOReader installed to `
 * Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `.adds/koreader` (adding the new icons to the existing icons folder)
 * Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now."
 * You should see the new interface.
-* Project: Title uses a separate cache from Cover Browser, so all your books will have to be scanned again.
+* Note: Project: Title uses a separate cache from Cover Browser, so _all_ of your books will have to be scanned again.
   * Project: Title can seem really slow compared to Cover Browser at first because of this scanning. It will be _much_ faster once your books are scanned. Cover Browser works the same way, but if you have been using it for a while, it may have been a long time since those initial scans.
   * To make this better, I strongly recommend you tap the "menu" icon in the upper-right of the screen, and tap "Extract and cache book information" when in your home screen. This will scan in all of your books at once, while you go do something else. Leave your reader plugged in and charging!
 * Take a look at the optional features below, some of them are pretty cool.
