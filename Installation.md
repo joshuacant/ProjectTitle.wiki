@@ -15,7 +15,7 @@ These steps are written for Kobo device owners, who have KOReader installed to `
 * You should see the new interface.
 * Note: Project: Title uses a separate cache from Cover Browser, so _all_ of your books will have to be scanned again.
   * Project: Title can seem really slow compared to Cover Browser at first because of this scanning. It will be _much_ faster once your books are scanned. Cover Browser works the same way, but if you have been using it for a while, it may have been a long time since those initial scans.
-  * To make this better, I strongly recommend you tap the "menu" icon in the upper-right of the screen, and tap "Extract and cache book information" when in your home screen. This will scan in all of your books at once, while you go do something else. Leave your reader plugged in and charging!
+  * To make this better, **I strongly recommend** you tap the "menu" icon in the upper-right of the screen, and tap "Extract and cache book information" when in your home screen. This will scan in all of your books at once, while you go do something else. Leave your reader plugged in and charging! How long it takes depends on how old your device is and how many books you have. It could take 2 minutes or it could take 20. But I think getting it done and over with at once is better.
 * Take a look at the optional features below, some of them are pretty cool.
 
 [[images/koreader-folder_locations.png]]
