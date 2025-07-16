@@ -23,14 +23,12 @@ Change that first line to:
 
 and don't change anything else. Now Project: Title will load no matter what version of KOReader you have installed. Please do not open issues if you run into problems after doing this. We only support this plugin on the specific versions of KOReader we've tested against.
 
-
-
-
-
 ***
 ***
 ***
-# New Method (please ignore for now!)
+
+# Future Method
+This method is coming in the next release of Project: Title. Use the steps above for now.
 
 On your device, inside the KOReader folder (the same folder where you found the `plugins`, `fonts`, and `icons` folders) there is another folder named `settings`. Inside that `settings` folder create a file with this exact name (all lowercase):
 
