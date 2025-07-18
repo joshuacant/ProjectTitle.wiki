@@ -35,7 +35,9 @@ These steps require the following: You have Calibre installed and a library alre
 * If everything is working, scan and add the rest of your books.
 * Note: Only newly added books will be scanned for page counts. If you replace a book on your device with exactly the same filename it had before, the page count will not appear until you rescan the file or all files.
 
-# Alternate Method (Optional in most cases, mandatory in some.)
+# Alternate Method
+_Note: This is optional in most cases, but mandatory in some._
+
 The default method for obtaining these Calibre plugin page counts on your device is by looking inside the EPUB file for the OPF metadata file that Calibre modifies to include custom columns. On some devices this could be too slow or, worse yet, not work at all. Fortunately, it takes just a couple more steps to include the page count at the end of the filename when syncing or sending the file to your device. This number isn't visible when you're looking through your books, but it can be read by the plugin very reliably.
 
 * After installing and configuring the plugin, locate the "Save Template" for your device. It is probably in one of the two locations below. There are others but they are less common, such as the per-device config for user-defined USB devices.
