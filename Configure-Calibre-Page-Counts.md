@@ -51,5 +51,6 @@ The default method for obtaining these Calibre plugin page counts on your device
 * Now when you copy/sync books to your device the filename will have text like ` P(263)` added to the end, where the number is the page count from the plugin. Because the page number is right in the filename no additional time is needed to look for it!
 
 # Troubleshooting
-If page counts seem wrong or wildly incorrect, check the Algorithm setting in the Count Pages plugin configuration.
-If page counts aren't showing up at all and you did not set up the filename method, try that. There could be issues with the metadata extraction.
+* If page counts seem wrong or wildly incorrect, check the Algorithm settings in the Count Pages plugin configuration.
+* If progress bars aren't showing up at all, try refreshing one book. If that works, either empty the cache via the plugin settings, or use the menu icon in the upper right to rescan whole folders or your entire library at once.
+* If you still don't see progress bars and you did not set up the filename method, try that. There could be issues with the metadata extraction.
