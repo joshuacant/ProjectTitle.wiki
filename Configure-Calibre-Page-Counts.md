@@ -1,6 +1,10 @@
 # Before You Begin
 We (the authors of Project: Title) _really_ like this feature. Making book-sized progress bars was the first code we wrote. We hope you'll give it a try, but we also understand that not everyone cares. There is a setting to show progress bars for all books without doing any of these steps, though they will all be the same size no matter the book length.
 
+# What This Does
+If you follow these steps, you will get progress bars for EPUB files that look like the image below, where the size indicates how long the book is.
+[[images/progress_bars_example.png]]
+
 # Install Plugin
 These steps require the following: You have Calibre installed and a library already set up for your books. Please seek another guide to the basics of using Calibre if you need assistance.
 
