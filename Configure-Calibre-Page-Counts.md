@@ -3,6 +3,7 @@ We (the authors of Project: Title) _really_ like this feature. Making book-sized
 
 # What This Does
 If you follow these steps, you will get progress bars for EPUB files that look like the image below, where the size indicates how long the book is.
+
 [[images/progress_bars_example.png]]
 
 # Install Plugin
