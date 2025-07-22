@@ -8,29 +8,7 @@ The reason is simple. Project: Title is fairly unusual for a KOReader plugin and
 
 _"But I don't care, I want to."_
 
-If you know what you're doing and accept the possible consequences: After copying the plugin folder to your device, open `main.lua` in a text editor and find the following code near the top:
-
-```
-local version_unsafe = true
-if (cv_int == safe_version) then
-    version_unsafe = false
-else
-```
-
-Change that first line to:
-
-`local version_unsafe = false`
-
-and don't change anything else. Now Project: Title will load no matter what version of KOReader you have installed. Please do not open issues if you run into problems after doing this. We only support this plugin on the specific versions of KOReader we've tested against.
-
-***
-***
-***
-
-# Future Method
-This method is coming in the next release of Project: Title. Use the steps above for now.
-
-On your device, inside the KOReader folder (the same folder where you found the `plugins`, `fonts`, and `icons` folders) there is another folder named `settings`. Inside that `settings` folder create a file with this exact name (all lowercase):
+If you know what you're doing and accept the possible consequences: On your device, inside the KOReader folder (the same folder where you found the `plugins`, `fonts`, and `icons` folders) there is another folder named `settings`. Inside that `settings` folder create a file with this exact name (all lowercase):
 
 `pt-skipversioncheck.txt`
 
