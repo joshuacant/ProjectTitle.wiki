@@ -3,3 +3,4 @@
 Here is a list of user patches that modify the appearance or behavior of Project: Title. Please visit the [KOReader wiki article](https://github.com/koreader/koreader/wiki/User-patches#installation) for user patches to learn how to use them.
 
 * [2-disable-unread-progressbars](https://gist.github.com/joshuacant/beb955c489eeb6da2c2558e19f48c0e6) This user patch hides progress bars in Cover Grid when the book has not been opened yet.
+* [2-menutext-overrides.lua](https://gist.github.com/joshuacant/9df9ec10b9eac2ffe7d530f28c8935e0) This user patch modifies filenames, primarily folders (but also regular files). It replaces underscores with spaces and moves the common English articles (the, a, an) from the end of the filename back to the start. e.g. A folder named `Frog_Bucket,_The` would appear as `The Frog Bucket`.
