@@ -1,6 +1,6 @@
 # How to Access Settings
 
-[[images/settings.png]]
+[[images/settings2.png]]
 
 # Title Bar Icon Functions
 
