@@ -11,6 +11,8 @@ Attention: Steps 1 through 3 are mandatory. Everything marked as "Optional" is o
   * On Kobo: `/.adds/koreader/`
   * On Kindle: `/koreader`
   * On Android: `koreader` at the root of your onboard storage
+  * On Pocketbook: `/applications/koreader`
+  * On Cervantes: `/mnt/private/koreader`
 * Open the zip file and copy the folder `projecttitle.koplugin` to the `[koreader]/plugins` folder on your device.
 
 # Step 3: Place the **required** fonts and icons
