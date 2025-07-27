@@ -1,22 +1,25 @@
-# Install the plugin
-These steps are written for Kobo device owners, who have KOReader installed to `.adds/koreader`, but should work on any device if you replace that location in the steps below with your KOReader installation folder.
+Attention: Steps 1 through 3 are mandatory. Everything marked as "Optional" is optional.
 
+# Step 1: Download the plugin, prepare your device
 * Download Project Title from the [releases page](https://github.com/joshuacant/ProjectTitle/releases).
 * Project Title releases are for specific versions of KOReader. Make sure you are running the exact version listed for the release you downloaded.
 * Before plugging your device in: Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and disable (uncheck) "Cover browser". Tap "Restart Now."
-* Plug in your device.
-* Download latest zip from the releases page.
-* Open the zip file and copy the folder `projecttitle.koplugin` to the `.adds/koreader/plugins` folder on your device.
+* Plug in your device via USB to your computer.
 
-# Mandatory: Place the additionally required fonts and icons
-* Inside the `.adds/koreader/plugins/projecttitle.koplugin` folder, locate and copy the `fonts` folder to `.adds/koreader` (adding the new fonts to the existing fonts folder)
-* Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `.adds/koreader` (adding the new icons to the existing icons folder)
-* Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now."
-* You should see the new interface.
+# Step 2: Locate the KOReader installation folder, install the plugin
+* In the steps below, `[koreader]/` means the folder that KOReader is installed to, on your device. This is different depending on what device you have: 
+  * On Kobo: `/.adds/koreader/`
+  * On Kindle: `/koreader`
+  * On Android: `koreader` at the root of your onboard storage
+* Open the zip file and copy the folder `projecttitle.koplugin` to the `[koreader]/plugins` folder on your device.
+
+# Step 3: Place the **required** fonts and icons
+* Inside the `[koreader]/plugins/projecttitle.koplugin` folder, locate and copy the `fonts` folder to `[koreader]/` Add the new fonts to the existing folder. Do not make a `/fonts/fonts` folder.
+* Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `[koreader]/` Add the new icons to the existing folder. Do not make an `/icons/icons` folder.
+* Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now." and you should see the new interface.
 * Note: Project: Title uses a separate cache from Cover Browser, so _all_ of your books will have to be scanned again.
   * Project: Title can seem really slow compared to Cover Browser at first because of this scanning. It will be _much_ faster once your books are scanned. Cover Browser works the same way, but if you have been using it for a while, it may have been a long time since those initial scans.
   * To make this better, **I strongly recommend** you tap the "menu" icon in the upper-right of the screen, and tap "Extract and cache book information" when in your home screen. This will scan in all of your books at once, while you go do something else. Leave your reader plugged in and charging! How long it takes depends on how old your device is and how many books you have. It could take 2 minutes or it could take 20. But I think getting it done and over with at once is better.
-* Take a look at the optional features below, some of them are pretty cool.
 
 [[images/koreader-folder_locations.png]]
 
