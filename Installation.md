@@ -20,12 +20,12 @@ Attention: Steps 1 through 3 are mandatory. Everything marked as "Optional" is o
 * Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `[koreader]/` Add the new icons to the existing folder. Do not make an `/icons/icons` folder.
 * Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now." and you should see the new interface.
 
+[[images/koreader-folder_locations.png]]
+
 # A Note on book scanning
   * Project: Title uses a separate cache from Cover Browser, so _all_ of your books will have to be scanned again.
   * Project: Title can seem really slow compared to Cover Browser at first because of this scanning. It will be _much_ faster once your books are scanned. Cover Browser works the same way, but if you have been using it for a while, it may have been a long time since those initial scans.
   * To make this better, **I strongly recommend** you tap the "menu" icon in the upper-right of the screen, and tap "Extract and cache book information" when in your home screen. This will scan in all of your books at once, while you go do something else. Leave your reader plugged in and charging! How long it takes depends on how old your device is and how many books you have. It could take 2 minutes or it could take 20. But I think getting it done and over with at once is better.
-
-[[images/koreader-folder_locations.png]]
 
 # Optional: Gestures
 Two new gestures are available under "File browser" marked with the plugin name. The functions will increase or decrease by 1, the items per page in the list modes. In cover grid mode, the changes only happen when you are using the same number for columns and rows. ie: 3x3 will change to 2x2 or 4x4, but an uneven 4x2 will never change in either direction. 
