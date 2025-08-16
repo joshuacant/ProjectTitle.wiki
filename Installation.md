@@ -53,4 +53,6 @@ If Project: Title doesn't even show up in the list of plugins:
 * If the reason is `Version not safe` then make sure you're using the matching KOReader version for the release you downloaded. If you are running KOReader nightly versions view this page for additional steps: [[Use With Nightly KOReader Builds]]
 
 # Uninstall
-To remove the plugin, disable it in KOReader (with reboot), then delete the `projecttitle.koplugin` folder from your device. You may also delete the `PT_bookinfo_cache.sqlite` file from the KOreader settings folder and the additional fonts and icons. Thanks for giving it a try.
+Thanks for giving it a try! If you just didn't like how it looks, that's okay. But if you're uninstalling because you couldn't get it to work right, please consider opening a bug report.
+  * To disable the plugin: re-enable "Cover Browser" from the plugins menu and restart KOReader.
+  * To completely remove the plugin:  Delete the `projecttitle.koplugin` folder from your device. You may also delete the `PT_bookinfo_cache.sqlite` file from the KOreader settings folder and the additional fonts and icons.
