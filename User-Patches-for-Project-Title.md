@@ -8,7 +8,8 @@ Here is a list of user patches that modify the appearance or behavior of Project
 
 ## Bundled user patches
 These user patches are located in the `resources` folder that comes with the plugin.
-  * "2-font-override.lua". If you want to have the main UI font match the sans-serif font used in by plugin: 
+  * `2-font-override.lua` This user patch sets the KOReader UI fonts to the sans-serif font that comes with the plugin, for a more consistent look. Make sure you have installed the fonts!
+  * `2-reader-footer-font-override.lua` This user patch sets the KOReader "Status Bar" (Footer) font to the serif font that comes with the plugin. Make sure you have installed the fonts!
 
 ## Not-bundled user patches
 These user patches don't come with the plugin, but you can download them at the links below.
