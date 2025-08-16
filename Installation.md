@@ -40,8 +40,8 @@ New settings are available by going to the top menu in KOReader, tapping the fil
 * Under "Book covers and info cache" you will find actions that will prune or empty the cache, as well as the current size of the cache.
 * The "scan home folder for new books automatically" option will (if any only if you have manually picked a home folder in KOreader) automatically scan for new books added to your device whenever KOReader restarts or is disconnected from a USB sharing session. You can stop the autoscan at any point by tapping the screen, so you're never stuck waiting for it to finish. 
 
-# Optional: Change the main UI font to match
-Inside the "resources" subfolder, there is a file named "2-font-override.lua". If you want to have the main UI font match the sans-serif font used in by plugin: Create a "patches" folder inside your "koreader" folder, copy or move that .lua file into it, and restart KOReader.
+# Optional: User Patches
+Included are a couple KOReader user patches that I have included because they make other aspects of KOReader match the look of the plugin. There are also some not-included user patches I've written that you might be interested in as well. You can find them here: [[User Patches for Project Title]]
 
 # Troubleshooting
 If after ejecting, you do not see the new UI:
