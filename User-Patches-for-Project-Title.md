@@ -1,8 +1,19 @@
 # User Patches for Project: Title
+Here is a list of user patches that modify the appearance or behavior of Project: Title. You can visit the [KOReader wiki article](https://github.com/koreader/koreader/wiki/User-patches#installation) for user patches to learn all about how they are created and used.
 
-Here is a list of user patches that modify the appearance or behavior of Project: Title. Please visit the [KOReader wiki article](https://github.com/koreader/koreader/wiki/User-patches#installation) for user patches to learn how to use them.
+## Instructions
+  * Create a `patches` folder inside your `koreader` folder. (Unless you already have one!)
+  * Copy the user patch lua file into the `patches` folder. (Note: Do not rename them, the filename is important.)
+  * Restart KOReader.
 
+## Bundled user patches
+These user patches are located in the `resources` folder that comes with the plugin.
+  * "2-font-override.lua". If you want to have the main UI font match the sans-serif font used in by plugin: 
+
+## Not-bundled user patches
+These user patches don't come with the plugin, but you can download them at the links below.
 * [2-disable-unread-progressbars](https://github.com/joshuacant/KOReader.patches/blob/main/2-disable-unread-progressbars.lua) This user patch hides progress bars in Cover Grid when the book has not been opened yet.
 * [2-menutext-overrides.lua](https://github.com/joshuacant/KOReader.patches/blob/main/2-menutext-overrides.lua) This user patch modifies filenames, primarily folders (but also regular files). It replaces underscores with spaces and moves the common English articles (the, a, an) from the end of the filename back to the start. e.g. A folder named `Frog_Bucket,_The` would appear as `The Frog Bucket`.
 
+## Making your own user patch
 A template is available here: [2-userpatch-template](https://github.com/joshuacant/ProjectTitle/blob/master/resources/2-userpatch-template.lua) to use as a starting point.
