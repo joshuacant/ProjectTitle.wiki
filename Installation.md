@@ -43,16 +43,7 @@ New settings are available by going to the top menu in KOReader, tapping the fil
 # Optional: User Patches
 Included are a couple KOReader user patches that I have included because they make other aspects of KOReader match the look of the plugin. There are also some not-included user patches I've written that you might be interested in as well. You can find them here: [[User Patches for Project Title]]
 
-# Troubleshooting
-If after ejecting, you do not see the new UI:
-* Please make sure you disabled "Cover browser" in the first step. This plugin will disable itself automatically if Cover Browser is ever enabled. 
-* Check to make sure the fonts and icons are in the right location. This plugin will disable itself automatically if these necessary files aren't found in the expected location.
-
-If Project: Title doesn't even show up in the list of plugins:
-* On your device look in the KOReader folder for a file named `crash.log` and open it in any text editor. Near the bottom, look for `therefore refusing to load Project: Title` and look at the lines above for the reason why.
-* If the reason is `Version not safe` then make sure you're using the matching KOReader version for the release you downloaded. If you are running KOReader nightly versions view this page for additional steps: [[Use With Nightly KOReader Builds]]
-
 # Uninstall
-Thanks for giving it a try! If you just didn't like how it looks, that's okay. But if you're uninstalling because you couldn't get it to work right, please consider opening a bug report.
+Thanks for giving it a try! If you didn't like how it looks, that's okay. But if you're uninstalling because you couldn't get it to work, or something was broken, please consider opening a bug report.
   * To disable the plugin: re-enable "Cover Browser" from the plugins menu and restart KOReader.
-  * To completely remove the plugin:  Delete the `projecttitle.koplugin` folder from your device. You may also delete the `PT_bookinfo_cache.sqlite` file from the KOreader settings folder and the additional fonts and icons.
+  * To completely remove the plugin:  Delete the `projecttitle.koplugin` folder from your device. You may also delete the `PT_bookinfo_cache.sqlite` file from the KOreader settings folder, and the additional fonts and icons.
