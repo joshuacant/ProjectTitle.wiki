@@ -1,4 +1,4 @@
-Attention: Steps 1 through 4 are mandatory. Everything marked as "Optional" is optional.
+_**Steps 1 through 4 are mandatory. Everything marked as "Optional" is optional.**_
 
 # Step 1: Download the plugin, prepare your device
 * Download Project Title from the [releases page](https://github.com/joshuacant/ProjectTitle/releases).
