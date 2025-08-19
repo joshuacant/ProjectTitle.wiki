@@ -6,20 +6,21 @@ Attention: Steps 1 through 3 are mandatory. Everything marked as "Optional" is o
 * Before plugging your device in: Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and disable (uncheck) "Cover browser". Tap "Restart Now."
 * Plug in your device via USB to your computer.
 
-# Step 2: Locate the KOReader installation folder, install the plugin
+# Step 2: Locate the KOReader installation folder
 * In the steps below, `[koreader]/` means the folder that KOReader is installed to, on your device. This is different depending on what device you have: 
   * On Kobo: `/.adds/koreader/`
   * On Kindle: `/koreader`
   * On Android: `koreader` at the root of your onboard storage
   * On Pocketbook: `/applications/koreader`
   * On Cervantes: `/mnt/private/koreader`
-* Open the zip file and copy the folder `projecttitle.koplugin` to the `[koreader]/plugins` folder on your device.
+* It should look similar to the image below:
+[[images/koreader-folder_locations.png]]
 
-# Step 3: Place the **required** fonts and icons
+
+# Step 3: Install the plugin and the **required** fonts and icons
+* Open the zip file and copy the folder `projecttitle.koplugin` to the `[koreader]/plugins` folder on your device.
 * Inside the `[koreader]/plugins/projecttitle.koplugin` folder, locate and copy the `fonts` folder to `[koreader]/` Add the new fonts to the existing folder. Do not make a `/fonts/fonts` folder.
 * Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `[koreader]/` Add the new icons to the existing folder. Do not make an `/icons/icons` folder.
-
-[[images/koreader-folder_locations.png]]
 
 # Step 4: Finish by enabling the plugin
 * Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now." and you should see the new interface.
