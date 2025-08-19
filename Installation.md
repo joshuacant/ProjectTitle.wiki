@@ -21,7 +21,7 @@ Attention: Steps 1 through 3 are mandatory. Everything marked as "Optional" is o
 
 [[images/koreader-folder_locations.png]]
 
-# Finish up
+# Step 4: Finish by enabling the plugin
 * Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now." and you should see the new interface.
 
 # A Note on book scanning
