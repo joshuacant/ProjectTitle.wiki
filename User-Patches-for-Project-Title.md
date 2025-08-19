@@ -1,4 +1,3 @@
-# User Patches for Project: Title
 Here is a list of user patches that modify the appearance or behavior of Project: Title. You can visit the [KOReader wiki article](https://github.com/koreader/koreader/wiki/User-patches#installation) for user patches to learn all about how they are created and used.
 
 ## Instructions
