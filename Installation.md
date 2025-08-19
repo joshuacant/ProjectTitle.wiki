@@ -18,9 +18,11 @@ Attention: Steps 1 through 3 are mandatory. Everything marked as "Optional" is o
 # Step 3: Place the **required** fonts and icons
 * Inside the `[koreader]/plugins/projecttitle.koplugin` folder, locate and copy the `fonts` folder to `[koreader]/` Add the new fonts to the existing folder. Do not make a `/fonts/fonts` folder.
 * Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `[koreader]/` Add the new icons to the existing folder. Do not make an `/icons/icons` folder.
-* Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now." and you should see the new interface.
 
 [[images/koreader-folder_locations.png]]
+
+# Finish up
+* Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now." and you should see the new interface.
 
 # A Note on book scanning
   * Project: Title uses a separate cache from Cover Browser, so _all_ of your books will have to be scanned again.
