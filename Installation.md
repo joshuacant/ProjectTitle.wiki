@@ -35,7 +35,7 @@ Several new gestures are available under "File browser" marked with the plugin n
 
 * Increase Items Per Page: This fits more items on the screen which results in smaller covers. Suggestion: Map under `Pinch`
 * Decrease Items Per Page: This fits fewer items on the screen which results in larger covers. Suggestion: Map under `Spread`
-* Note: In cover grid mode, the change only happens when you are using the same number for columns and rows. ie: 3x3 will change to 2x2 or 4x4, but an uneven 4x2 will never change in either direction.
+  * Note: In cover grid mode, the change only happens when you are using the same number for columns and rows. ie: 3x3 will change to 2x2 or 4x4, but an uneven 4x2 will never change in either direction.
 * Cover Grid: Sets display mode to Cover Grid.
 * Cover List: Sets display mode to Cover List.
 
