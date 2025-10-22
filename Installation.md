@@ -31,10 +31,13 @@ _**Steps 1 through 4 are mandatory. Everything marked as "Optional" is optional.
   * To make this better, **I strongly recommend** you tap the "menu" icon in the upper-right of the screen, and tap "Extract and cache book information" when in your home screen. This will scan in all of your books at once, while you go do something else. Leave your reader plugged in and charging! How long it takes depends on how old your device is and how many books you have. It could take 2 minutes or it could take 20. But I think getting it done and over with at once is better.
 
 # Optional: Gestures
-Two new gestures are available under "File browser" marked with the plugin name. The functions will increase or decrease by 1, the items per page in the list modes. In cover grid mode, the changes only happen when you are using the same number for columns and rows. ie: 3x3 will change to 2x2 or 4x4, but an uneven 4x2 will never change in either direction. 
+Several new gestures are available under "File browser" marked with the plugin name. 
 
 * Increase Items Per Page: This fits more items on the screen which results in smaller covers. Suggestion: Map under `Pinch`
 * Decrease Items Per Page: This fits fewer items on the screen which results in larger covers. Suggestion: Map under `Spread`
+* Note: In cover grid mode, the change only happens when you are using the same number for columns and rows. ie: 3x3 will change to 2x2 or 4x4, but an uneven 4x2 will never change in either direction.
+* Cover Grid: Sets display mode to Cover Grid.
+* Cover List: Sets display mode to Cover List.
 
 # Optional: Display settings and autoscan feature
 New settings are available by going to the top menu in KOReader, tapping the filing cabinet, "Settings", and then the sub-menu for this plugin. 
