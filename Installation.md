@@ -14,7 +14,7 @@ _**Steps 1 through 4 are mandatory. Everything marked as "Optional" is optional.
   * On Pocketbook: `/applications/koreader`
   * On Cervantes: `/mnt/private/koreader`
 
-# Step 3: Install the plugin and the **required** fonts and icons
+# Step 3: Install the plugin
 * Open the zip file and copy the folder `projecttitle.koplugin` to the `[koreader]/plugins` folder on your device.
 
 # Step 4: Finish by enabling the plugin
