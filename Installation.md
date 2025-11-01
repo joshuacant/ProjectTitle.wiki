@@ -19,8 +19,6 @@ _**Steps 1 through 4 are mandatory. Everything marked as "Optional" is optional.
 
 # Step 3: Install the plugin and the **required** fonts and icons
 * Open the zip file and copy the folder `projecttitle.koplugin` to the `[koreader]/plugins` folder on your device.
-* Inside the `[koreader]/plugins/projecttitle.koplugin` folder, locate and copy the `fonts` folder to `[koreader]/` Add the new fonts to the existing folder. Do not make a `/fonts/fonts` folder.
-* Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `[koreader]/` Add the new icons to the existing folder, if there is one. It is fine if there isn't. Do not make an `/icons/icons` folder. 
 
 # Step 4: Finish by enabling the plugin
 * Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now." and you should see the new interface.
@@ -53,3 +51,8 @@ Included are a couple KOReader user patches that I have included because they ma
 Thanks for giving it a try! If you didn't like how it looks, that's okay. But if you're uninstalling because you couldn't get it to work, or something was broken, please consider opening a bug report.
   * To disable the plugin: re-enable "Cover Browser" from the plugins menu and restart KOReader.
   * To completely remove the plugin:  Delete the `projecttitle.koplugin` folder from your device. You may also delete the `PT_bookinfo_cache.sqlite` file from the KOreader settings folder, and the additional fonts and icons.
+
+# Old manual font and icon install steps
+These steps are no longer needed with versions 3.5 and higher, but if you are installing an older version here's what you need to do during "Step 3" above
+  * Inside the `[koreader]/plugins/projecttitle.koplugin` folder, locate and copy the `fonts` folder to `[koreader]/` Add the new fonts to the existing folder. Do not make a `/fonts/fonts` folder.
+  * Inside the `projecttitle.koplugin` folder, locate and copy the `icons` folder to `[koreader]/` Add the new icons to the existing folder, if there is one. It is fine if there isn't. Do not make an `/icons/icons` folder. 
