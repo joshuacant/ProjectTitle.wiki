@@ -14,6 +14,7 @@ These user patches are located in the `resources` folder that comes with the plu
 These user patches don't come with the plugin, but you can download them at the links below.
 * A list of all the user patches I have written is available at this repo now: https://github.com/joshuacant/KOReader.patches
 * @loeffner has written several user patches, and they are available at his repo: https://github.com/loeffner/KOReader.patches
+* @SeriousHornet also has some patches, available here: https://github.com/SeriousHornet/KOReader.patches
 * [2-project-title-jpeg-filter.lua](https://gist.github.com/mallomar/22176237a7c72b585b802db83d67b38f) This user patch will hide jpg and jpeg files from the Library mode. You could also modify it to remove different file types as well! (This user patch was contributed by @mallomar)
 * [2-progress-bar-colors.lua](https://gist.github.com/mallomar/147bc13f90fee36df16c6896d0c79e67) This user patch changes the color of progress bars on full-color devices. (This user patch was contributed by @mallomar)
 
