@@ -27,7 +27,7 @@ These user patches don't come with the plugin, but you can download them at the 
 ## General User Patches that work with Project: Title
 These user patches are not written with this plugin in mind, but I put in extra effort to make sure they are compatible.
 * [2-BrowseByMetadata.lua](https://github.com/koreader/koreader/issues/8472) This user patch adds browsing by metatdata options, like author, title, series, keywords, etc.
-* [2-browser-folder-cover.lua](https://github.com/sebdelsol/KOReader.patches/blob/main/2-browser-folder-cover.lua) This user patch has a LOT more options for customizing the icons that appear for folders.
+* [2-browser-folder-cover.lua](https://github.com/sebdelsol/KOReader.patches/blob/main/2-browser-folder-cover.lua) This user patch has a LOT more options for customizing the icons that appear for folders. (It has come to my attention that the settings for this user patch don't apply to PT. If someone forks this plugin and adds PT support please let me know!)
 * In fact, @sebdelsol writes a lot of really good patches. Some are compatible with Project: Title, but some aren't. They are available at his repo: https://github.com/sebdelsol/KOReader.patches
 * https://github.com/zenixlabs/koreader-frankenpatches-public has some good patches
 * And so does: https://github.com/omer-faruq/koreader-user-patches
