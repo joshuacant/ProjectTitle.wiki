@@ -29,6 +29,8 @@ These user patches are not written with this plugin in mind, but I put in extra 
 * [2-BrowseByMetadata.lua](https://github.com/koreader/koreader/issues/8472) This user patch adds browsing by metatdata options, like author, title, series, keywords, etc.
 * [2-browser-folder-cover.lua](https://github.com/sebdelsol/KOReader.patches/blob/main/2-browser-folder-cover.lua) This user patch has a LOT more options for customizing the icons that appear for folders.
 * In fact, @sebdelsol writes a lot of really good patches. Some are compatible with Project: Title, but some aren't. They are available at his repo: https://github.com/sebdelsol/KOReader.patches
+* https://github.com/zenixlabs/koreader-frankenpatches-public has some good patches
+* And so does: https://github.com/omer-faruq/koreader-user-patches
 
 ## Making your own user patch
 A template is available here: [2-userpatch-template](https://github.com/joshuacant/ProjectTitle/blob/master/resources/2-userpatch-template.lua) to use as a starting point.
