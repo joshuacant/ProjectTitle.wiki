@@ -1,9 +1,14 @@
 _**Steps 1 through 4 are mandatory. Everything marked as "Optional" is optional.**_
 
-# Step 1: Download the plugin, prepare your device
+_Not all versions of KOReader are supported or will be supported. If you upgrade KOReader, you will need to upgrade Project: Title, and if there is no version of PT yet for that version, it will be blocked from loading. You would then have to choose between downgrading KOReader or waiting for an update from us. If you really like using this plugin, we strongly recommend waiting to upgrade KOReader once you've made sure there's a new version of PT out for it._
+
+# Step 1: Download the plugin and prepare your device
 * Download Project Title from the [releases page](https://github.com/joshuacant/ProjectTitle/releases).
-* Project Title releases are for specific versions of KOReader. Make sure you are running the exact version listed for the release you downloaded.
-* Before plugging your device in: Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and disable (uncheck) "Cover browser". Tap "Restart Now."
+  * Project Title releases are for specific versions of KOReader. Make sure you are running the exact version listed for the release you downloaded.
+* Before plugging your device in: **DO NOT SKIP THIS STEP!!!**
+  * Show the top menu for KOReader.
+  * Tap the wrench icon, "More tools", "Plugin management", and disable (uncheck) "Cover browser".
+  * Tap "Restart Now."
 * Plug in your device via USB to your computer.
 
 # Step 2: Locate the KOReader installation folder
