@@ -20,6 +20,7 @@ These user patches don't come with the plugin, but you can download them at the 
    * https://github.com/SeriousHornet/KOReader.patches
 * @angelsangita has a couple patches for PT:
    * https://github.com/angelsangita/Koreader-Patches
+* @whatsnewsisyphus has a few here: https://github.com/whatsnewsisyphus/koreader-patches
 * @mallomar made the following patches:
    * [2-project-title-jpeg-filter.lua](https://gist.github.com/mallomar/22176237a7c72b585b802db83d67b38f) This user patch will hide jpg and jpeg files from the Library mode. You could also modify it to remove different file types as well!
    * [2-progress-bar-colors.lua](https://gist.github.com/mallomar/147bc13f90fee36df16c6896d0c79e67) This user patch changes the color of progress bars on full-color devices.
