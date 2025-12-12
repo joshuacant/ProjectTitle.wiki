@@ -12,7 +12,7 @@ These user patches are located in the `resources` folder that comes with the plu
 
 ## User Patches for Project: Title only
 These user patches don't come with the plugin, but you can download them at the links below.
-* A list of all the user patches I have written is available at this repo now:
+* Patches by me:
    * https://github.com/joshuacant/KOReader.patches
 * Patches by @loeffner
    * https://github.com/loeffner/KOReader.patches
