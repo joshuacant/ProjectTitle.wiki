@@ -10,8 +10,8 @@ These user patches are located in the `resources` folder that comes with the plu
   * `2-font-override.lua` This user patch sets the KOReader UI fonts to the sans-serif font that comes with the plugin, for a more consistent look. Make sure you have installed the fonts!
   * `2-reader-footer-font-override.lua` This user patch sets the KOReader "Status Bar" (Footer) font to the serif font that comes with the plugin. Make sure you have installed the fonts!
 
-## User Patches for Project: Title only
-These user patches don't come with the plugin, but you can download them at the links below.
+## User Patches that work with Project: Title
+Below is a link to a LOT of user patches that are compatible with Project: Title. Some require it, some work even if you're not using PT. Some of the patches are the links below are not compatible, so make sure you read the descriptions before downloading.
 * Patches by me:
    * https://github.com/joshuacant/KOReader.patches
 * Patches by @loeffner
@@ -27,14 +27,16 @@ These user patches don't come with the plugin, but you can download them at the 
    * [2-progress-bar-colors.lua](https://gist.github.com/mallomar/147bc13f90fee36df16c6896d0c79e67) This user patch changes the color of progress bars on full-color devices.
 * Patches by @nahuelpucciarelli
    * https://github.com/nahuelpucciarelli/KOReader.patches 
-
-## General User Patches that work with Project: Title
-These user patches are not written with this plugin in mind, but I put in extra effort to make sure they are compatible.
-* [2-BrowseByMetadata.lua](https://github.com/koreader/koreader/issues/8472) This user patch adds browsing by metatdata options, like author, title, series, keywords, etc.
-* [2-browser-folder-cover.lua](https://github.com/sebdelsol/KOReader.patches/blob/main/2-browser-folder-cover.lua) This user patch has a LOT more options for customizing the icons that appear for folders. (It has come to my attention that the settings for this user patch don't apply to PT. If someone forks this plugin and adds PT support please let me know!)
-* In fact, @sebdelsol writes a lot of really good patches. Some are compatible with Project: Title, but some aren't. They are available at his repo: https://github.com/sebdelsol/KOReader.patches
-* https://github.com/zenixlabs/koreader-frankenpatches-public has some good patches
-* And so does: https://github.com/omer-faruq/koreader-user-patches
+* Patches by @rkram5424
+   * https://github.com/rkram5424/KOReader.patches
+* Patches by @sebdelsol (Note: Some are compatible with Project: Title, but some aren't.)
+  * https://github.com/sebdelsol/KOReader.patches
+* Patches by @zenixlabs
+  * https://github.com/zenixlabs/koreader-frankenpatches-public
+* Patches by @omer-faruq
+  * https://github.com/omer-faruq/koreader-user-patches
+* Patch by @hius07 and several other contributors
+  * [2-BrowseByMetadata.lua](https://github.com/koreader/koreader/issues/8472) This user patch adds browsing by metatdata options; like author, title, series, keywords, etc.
 
 ## Making your own user patch
 A template is available here: [2-userpatch-template](https://github.com/joshuacant/ProjectTitle/blob/master/resources/2-userpatch-template.lua) to use as a starting point.
