@@ -33,6 +33,8 @@ Below is a link to a LOT of user patches that are compatible with Project: Title
   * https://github.com/sebdelsol/KOReader.patches
 * Patches by @zenixlabs
   * https://github.com/zenixlabs/koreader-frankenpatches-public
+* Patches by @jandamm
+  * https://github.com/jandamm/KOReader.patches/
 * Patches by @omer-faruq
   * https://github.com/omer-faruq/koreader-user-patches
 * Patch by @hius07 and several other contributors
