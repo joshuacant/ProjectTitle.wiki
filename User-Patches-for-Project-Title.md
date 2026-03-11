@@ -29,6 +29,8 @@ Below is a link to a LOT of user patches that are compatible with Project: Title
    * https://github.com/nahuelpucciarelli/KOReader.patches 
 * Patches by @rkram5424
    * https://github.com/rkram5424/KOReader.patches
+* Patches by AnthonyGress
+   * https://github.com/AnthonyGress/KOReader.patches
 * Patches by @sebdelsol (Note: Some are compatible with Project: Title, but some aren't.)
   * https://github.com/sebdelsol/KOReader.patches
 * Patches by @zenixlabs
