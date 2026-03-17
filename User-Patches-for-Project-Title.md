@@ -16,6 +16,8 @@ Below is a link to a LOT of user patches that are compatible with Project: Title
    * https://github.com/joshuacant/KOReader.patches
 * Patches by @loeffner
    * https://github.com/loeffner/KOReader.patches
+* Patches by @timoleistner
+   * https://github.com/timoleistner/KOReader.patches
 * Patches by @SeriousHornet
    * https://github.com/SeriousHornet/KOReader.patches
 * Patches by @angelsangita
