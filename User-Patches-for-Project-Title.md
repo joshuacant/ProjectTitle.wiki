@@ -8,7 +8,7 @@ Here is a list of user patches that modify the appearance or behavior of Project
 ## Bundled user patches
 These user patches are located in the `resources` folder that comes with the plugin.
   * `2-font-override.lua` This user patch sets the KOReader UI fonts to the sans-serif font that comes with the plugin, for a more consistent look. Make sure you have installed the fonts!
-  * `2-reader-footer-font-override.lua` This user patch sets the KOReader "Status Bar" (Footer) font to the serif font that comes with the plugin. Make sure you have installed the fonts!
+  * `2-reader-footer-font-override.lua` This user patch is no longer included as KOReader now supports picking a custom footer font.
 
 ## User Patches that work with Project: Title
 Below is a link to a LOT of user patches that are compatible with Project: Title. Some require it, some work even if you're not using PT. Some of the patches are the links below are not compatible, so make sure you read the descriptions before downloading.
