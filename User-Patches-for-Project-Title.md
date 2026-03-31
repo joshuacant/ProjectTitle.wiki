@@ -45,6 +45,10 @@ Below is a link to a LOT of user patches that are compatible with Project: Title
   * [2-BrowseByMetadata.lua](https://github.com/koreader/koreader/issues/8472) This user patch adds browsing by metatdata options; like author, title, series, keywords, etc.
 * Patches by @Euphoriyy
   * https://github.com/Euphoriyy/KOReader.patches
+* Patches by igarizio
+   * https://github.com/igarizio/KOReader.patches
+* Patches by de3sw2aq1
+   * https://github.com/de3sw2aq1/koreader-patches
 
 ## Making your own user patch
 A template is available here: [2-userpatch-template](https://github.com/joshuacant/ProjectTitle/blob/master/resources/2-userpatch-template.lua) to use as a starting point.
