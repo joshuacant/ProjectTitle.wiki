@@ -8,7 +8,10 @@ Here is a list of user patches that modify the appearance or behavior of Project
 ## Bundled user patches
 These user patches are located in the `resources` folder that comes with the plugin.
   * `2-font-override.lua` This user patch sets the KOReader UI fonts to the sans-serif font that comes with the plugin, for a more consistent look. Make sure you have installed the fonts!
-  * `2-reader-footer-font-override.lua` This user patch is no longer included as KOReader now supports picking a custom footer font.
+  * `2-nontouch-toolbar-fix.lua` This user patch is for older Kindle devices without a touchscreen. It enables using the arrow keys to access the icons in the toolbar (home, favorites, history, etc...). If you can't press "up" from the first book and enter the toolbar, try adding this patch to your device.
+
+## No longer bundled user patches
+  * `2-reader-footer-font-override.lua` This user patch is no longer included as KOReader now supports picking a custom footer font. You should remove it from your device.
 
 ## User Patches that work with Project: Title
 Below is a link to a LOT of user patches that are compatible with Project: Title. Some require it, some work even if you're not using PT. Some of the patches are the links below are not compatible, so make sure you read the descriptions before downloading.
