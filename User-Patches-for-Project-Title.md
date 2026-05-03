@@ -55,3 +55,13 @@ Below is a link to a LOT of user patches that are compatible with Project: Title
 
 ## Making your own user patch
 A template is available here: [2-userpatch-template](https://github.com/joshuacant/ProjectTitle/blob/master/resources/2-userpatch-template.lua) to use as a starting point.
+
+## Updating user patches to work with PT 3.8 and above
+At or near the very bottom of the user patch file should be this line:
+```
+userpatch.registerPatchPluginFunc("coverbrowser", patchCoverBrowser)
+```
+Change it to:
+```
+userpatch.registerPatchPluginFunc("projecttitle", patchCoverBrowser)
+```
