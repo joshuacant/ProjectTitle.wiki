@@ -10,7 +10,7 @@ _"But I don't care, I want to."_
 
 If you know what you're doing and accept the possible consequences:
 
-* On your device, find the KOReader folder (the same folder where you found the `plugins`, `fonts`, and `icons` folders)
+* On your device, find the KOReader folder (the same folder where you found the `plugins` folder)
 * Inside there is another folder named `settings`. Go into this folder.
 * Inside this `settings` folder create a file with this exact name (all lowercase): `pt-skipversioncheck.txt`
 * The contents of the file do not matter and you can leave it completely empty.
